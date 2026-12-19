@@ -15,6 +15,9 @@ public:
                 if(s == ans)
                    return true;
             }
+
+            if(s.substr(0,len) != ans)
+               return false;
         }
 
         return false;
