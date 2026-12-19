@@ -1,6 +1,7 @@
 class Solution {
+
 public:
-    bool isPrefixString(string s, vector<string>& words) {
+    bool isPrefixString(string s,vector<string>&words) {
 
         int n = words.size();
         string ans = "";
@@ -10,13 +11,12 @@ public:
             ans += words[i];
             int len = ans.length();
 
-            if(len <= s.length()) {
+            if(len <= s.length() && s == ans) {
 
-                if(s == ans)
-                   return true;
+                return true;
             }
 
-            if(s.substr(0,len) != ans)
+            if(ans != s.substr(0,len))
                return false;
         }
 
