@@ -17,22 +17,24 @@ public:
 
                 if(cnt == k) {
 
-                    ans.insert(ans.begin(),'-');
+                    ans += '-';
                     cnt = 0;
                 }
 
                 if(s[i] >= '0' && s[i] <= '9') {
 
-                    ans.insert(ans.begin(),s[i]);
+                    ans += s[i];
                 }
                 else {
 
-                    ans.insert(ans.begin(),toupper(s[i]));
+                    ans += toupper(s[i]);
                 }
 
                 cnt++;
             }
         }
+        
+        reverse(ans.begin(),ans.end());
 
         return ans;
     }
