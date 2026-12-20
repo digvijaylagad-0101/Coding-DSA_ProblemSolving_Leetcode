@@ -1,10 +1,11 @@
 class Solution {
+
 public:
-    string licenseKeyFormatting(string s, int k) {
-        
+    string licenseKeyFormatting(string s,int k) {
+
         int n = s.length();
-        int num = 0;
         string ans = "";
+        int cnt = 0;
 
         for(int i=n-1;i >= 0;i--) {
 
@@ -13,22 +14,23 @@ public:
                 continue;
             }
             else {
-                
-                if(num == k) {
 
-                   ans.insert(ans.begin(),'-');
-                   num = 0;
-                }
-                
-                if(s[i] >= 'a' && s[i] <= 'z') {
+                if(cnt == k) {
 
-                    ans.insert(ans.begin(),toupper(s[i]));
+                    ans.insert(ans.begin(),'-');
+                    cnt = 0;
                 }
-                else {
+
+                if(s[i] >= '0' && s[i] <= '9') {
 
                     ans.insert(ans.begin(),s[i]);
                 }
-                num++;
+                else {
+
+                    ans.insert(ans.begin(),toupper(s[i]));
+                }
+
+                cnt++;
             }
         }
 
