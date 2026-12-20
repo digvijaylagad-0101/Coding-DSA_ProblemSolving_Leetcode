@@ -4,7 +4,7 @@ public:
     bool checkRecord(string s) {
 
         int n = s.length();
-        int cntL = 0,cntA = 0;
+        int cntL = 0, cntA = 0;
         bool flag = false;
 
         for(int i=0;i < n;i++) {
