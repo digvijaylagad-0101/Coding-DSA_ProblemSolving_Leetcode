@@ -1,7 +1,8 @@
 class Solution {
+
 public:
-    int dominantIndex(vector<int>& nums) {
-        
+    int dominantIndex(vector<int>&nums) {
+
         int n = nums.size();
         int num = *max_element(nums.begin(),nums.end());
         int cnt = 0, ans = 0;
@@ -18,7 +19,7 @@ public:
             }
         }
 
-        if(cnt == n-1)
+        if(cnt == n-1) 
            return ans;
         else
            return -1;
