@@ -4,7 +4,7 @@ public:
         
         vector<int> ans;
 
-        for(int i=left;i <= right;i++) {
+        for(int i = left;i <= right;i++) {
 
             int num = i;
             bool flag = true;
