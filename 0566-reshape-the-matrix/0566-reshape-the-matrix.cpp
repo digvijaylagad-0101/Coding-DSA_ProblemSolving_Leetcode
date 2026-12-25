@@ -2,8 +2,8 @@ class Solution {
 public:
     vector<vector<int>> matrixReshape(vector<vector<int>>& mat, int r, int c) {
         
-        vector<int> all;
         vector<vector<int>> ans(r,vector<int>(c));
+        vector<int> all;
         int p = 0;
 
         for(int i=0;i < mat.size();i++) {
