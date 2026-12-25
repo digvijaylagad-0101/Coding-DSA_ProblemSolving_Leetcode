@@ -16,7 +16,7 @@ public:
 
                 ans += s[i];
             }
-        }
+        } 
 
         return ans;
     }
