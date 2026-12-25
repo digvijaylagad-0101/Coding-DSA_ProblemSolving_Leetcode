@@ -1,17 +1,17 @@
 class Solution {
 public:
     string reverseWords(string s) {
-        
+
         int n = s.length();
-        vector<string> v;
         string str = "";
         string ans = "";
 
-        for(int i = n-1;i >= 0;i--) {
+        for(int i=0;i < n;i++) {
 
             if(s[i] == ' ') {
 
-                v.push_back(str);
+                reverse(str.begin(),str.end());
+                ans += (str + ' ');
                 str = "";
             }
             else {
@@ -20,19 +20,8 @@ public:
             }
         }
 
-        v.push_back(str);
-        
-        for(int j = v.size()-1;j >= 0;j--) {
-
-            if(j != 0) {
-
-                ans += (v[j] + ' ');
-            }
-            else {
-
-                ans += v[j];
-            }
-        }
+        reverse(str.begin(),str.end());
+        ans += str;
 
         return ans;
     }
