@@ -15,9 +15,9 @@ public:
 
             v.push_back(it.second);
         }
-
+        
         sort(v.begin(),v.end());
-
+        
         int j=0;
 
         while(j+k < v.size()) {
