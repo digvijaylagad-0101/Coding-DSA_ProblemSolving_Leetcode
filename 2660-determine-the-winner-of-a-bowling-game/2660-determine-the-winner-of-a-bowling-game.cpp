@@ -3,17 +3,17 @@ public:
     int isWinner(vector<int>& player1, vector<int>& player2) {
 
         int n = player1.size();
-        int ans1 = 0, ans2 = 0;
+        int sum1 = 0, sum2 = 0;
 
         for(int i=0;i < n;i++) {
 
             if((i >= 1 && player1[i-1] == 10) || (i >= 2 && player1[i-2] == 10)) {
 
-                ans1 += 2*player1[i];
+                sum1 += 2*player1[i];
             }
             else {
 
-                ans1 += player1[i];
+                sum1 += player1[i];
             }
         }
 
@@ -21,17 +21,17 @@ public:
 
             if((j >= 1 && player2[j-1] == 10) || (j >= 2 && player2[j-2] == 10)) {
 
-                ans2 += 2*player2[j];
+                sum2 += 2*player2[j];
             }
             else {
 
-                ans2 += player2[j];
+                sum2 += player2[j];
             }
         }
 
-        if(ans1 > ans2)
+        if(sum1 > sum2)
            return 1;
-        else if(ans1 < ans2)
+        else if(sum1 < sum2) 
            return 2;
         else
            return 0;
