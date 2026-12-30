@@ -3,13 +3,18 @@ class Solution {
 public:
     string kthDistinct(vector<string>&arr,int k) {
 
+        int n = arr.size();
+        unordered_map<string,int> umpp;
         int cnt = 0;
 
-        for(int i=0;i < arr.size();i++) {
+        for(int i=0;i < n;i++) {
 
-            int total = count(arr.begin(),arr.end(),arr[i]);
+            umpp[arr[i]]++;
+        }
 
-            if(total == 1) {
+        for(int i=0;i < n;i++) {
+
+            if(umpp[arr[i]] == 1) {
 
                 cnt++;
             }
