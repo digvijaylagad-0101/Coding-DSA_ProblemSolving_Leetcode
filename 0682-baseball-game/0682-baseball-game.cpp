@@ -1,6 +1,7 @@
 class Solution {
+
 public:
-    int calPoints(vector<string>& operations) {
+    int calPoints(vector<string>&operations) {
 
         int n = operations.size();
         vector<int> all;
@@ -8,7 +9,7 @@ public:
         int p = -1;
 
         for(int i=0;i < n;i++) {
-            
+
             if(operations[i] != "C" && operations[i] != "D" && operations[i] != "+") {
 
                 all.push_back(stoi(operations[i]));
@@ -18,10 +19,10 @@ public:
 
                 all.pop_back();
                 p--;
-            }
+            } 
             else if(operations[i] == "D" && !all.empty()) {
 
-                all.push_back(all[p]*2);
+                all.push_back(2*all[p]);
                 p++;
             }
             else if(operations[i] == "+" && p >= 1) {
