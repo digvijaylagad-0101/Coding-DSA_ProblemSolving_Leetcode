@@ -1,4 +1,5 @@
 class Solution {
+
 public:
     int secondHighest(string s) {
 
@@ -12,7 +13,7 @@ public:
 
                 int val = s[i] - '0';
 
-                if(val > high && val > sHigh) {
+                if(val > high) {
 
                     sHigh = high;
                     high = val;
